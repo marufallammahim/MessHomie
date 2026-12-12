@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const modules = [
   { number: "01", title: "Meals", detail: "Flexible meal planning and daily participation.", status: "Planned" },
   { number: "02", title: "Bazar & expenses", detail: "Transparent purchases, approvals and records.", status: "Planned" },
@@ -9,10 +11,10 @@ export default function HomePage() {
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-6xl flex-col px-5 py-8 sm:px-8 lg:px-12">
       <header className="flex items-center justify-between border-b border-white/10 pb-6">
-        <a href="/" aria-label="MeesHomie home" className="flex items-center gap-3 font-semibold tracking-tight">
+        <Link href="/" aria-label="MeesHomie home" className="flex items-center gap-3 font-semibold tracking-tight">
           <span className="grid h-10 w-10 place-items-center rounded-2xl bg-violet text-xl font-black text-ink">M</span>
           <span className="text-lg">Mees<span className="text-lavender">Homie</span></span>
-        </a>
+        </Link>
         <span className="rounded-full border border-violet/30 bg-violet/10 px-3 py-1.5 text-xs font-medium text-lavender">Foundation preview</span>
       </header>
 
